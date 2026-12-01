@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WaterSpan — Privacy Policy / 개인정보처리방침</title>
+  <meta name="description" content="Official Privacy Policy for WaterSpan (com.francisco.waterspan) on iOS and Android." />
+  <style>
+    :root {
+      --bg: #0C1512;
+      --card: #14211C;
+      --stroke: #22382F;
+      --leaf: #4ADE80;
+      --water: #38BDF8;
+      --txt: #EEF6F1;
+      --sec: #94AEA0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--txt);
+      line-height: 1.68;
+      padding: 32px 18px 64px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      border-bottom: 1px solid var(--stroke);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: inline-block;
+      color: var(--leaf);
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 8px 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--sec);
+      font-size: 14px;
+      margin: 0;
+    }
+    .nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .nav a {
+      color: var(--water);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 21px;
+      color: var(--leaf);
+      border-bottom: 1px solid var(--stroke);
+      padding-bottom: 10px;
+    }
+    h3 {
+      margin: 20px 0 6px;
+      font-size: 16.5px;
+      color: var(--txt);
+    }
+    p, li {
+      color: var(--txt);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    code {
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--water);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13.5px;
+    }
+    a { color: var(--leaf); }
+    footer {
+      color: var(--sec);
+      font-size: 13px;
+      text-align: center;
+      margin-top: 36px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="brand">WaterSpan</span>
+      <h1>Privacy Policy · 개인정보처리방침</h1>
+      <p class="meta">
+        Application: <strong>WaterSpan</strong> (<code>com.francisco.waterspan</code>) &nbsp;|&nbsp;
+        Last Updated: <strong>November 30, 2026</strong>
+      </p>
+      <nav class="nav" aria-label="Language and navigation">
+        <a href="#english">English</a>
+        <a href="#korean">한국어</a>
+        <a href="./index.html">Support / 고객지원</a>
+      </nav>
+    </header>
+
+    <section id="english" class="card" lang="en">
+      <h2>English — Privacy Policy</h2>
+
+      <h3>1. Overview</h3>
+      <p>
+        <strong>WaterSpan</strong> (bundle/package identifier <code>com.francisco.waterspan</code>) is an offline, on-device houseplant watering, snooze, and seasonal care tracker. We do not require user accounts or login, and we do not operate backend databases, advertising networks, or behavioral analytics trackers that collect your plant records.
+      </p>
+
+      <h3>2. Data Stored Locally on Your Device</h3>
+      <ul>
+        <li><strong>Plant &amp; Care Records:</strong> Plant names, species, room tags, watering/fertilizing/repotting schedules, damp-soil snoozes, seasonal dormancy preferences, and care logs (up to 8,000 most recent logs retained locally) are stored exclusively on your device using local application storage.</li>
+        <li><strong>Home Screen Widget:</strong> If you enable the WaterSpan Pro home screen widget, read-only watering summary text (count of plants due, overdue status, next scheduled date, and update timestamp) is stored locally on your device for widget rendering only.</li>
+        <li><strong>Cloud Backup Disabled on Android:</strong> Android Auto Backup is disabled (<code>android:allowBackup="false"</code>) so WaterSpan does not automatically upload your local app database to third-party cloud backup servers.</li>
+        <li><strong>User-Initiated Export &amp; Import:</strong> Only when you explicitly tap <em>Export JSON</em> or <em>Export CSV</em> does WaterSpan create a temporary export file in local app cache and open your device's system share sheet so you decide where to save or send it. Temporary exported files remain in app cache for up to 24 hours so receiving apps (such as email or cloud drive apps) can finish reading the file, and are automatically pruned on subsequent app launches after 24 hours (or immediately when you tap <em>Delete All Data</em>).</li>
+      </ul>
+
+      <h3>3. Device Permissions</h3>
+      <ul>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>):</strong> Used strictly on-device to deliver daily grouped watering reminders that you configure. WaterSpan does not request Android exact alarm permission (<code>SCHEDULE_EXACT_ALARM</code> is explicitly blocked).</li>
+        <li><strong>In-App Billing (<code>com.android.vending.BILLING</code>):</strong> Used solely to process optional one-time WaterSpan Pro unlocks and purchase restorations through the official store.</li>
+        <li>WaterSpan does <strong>not</strong> access your camera, photo library, microphone, contacts, precise location, or any health or financial data.</li>
+      </ul>
+
+      <h3>4. In-App Purchases &amp; Anonymous Entitlement Sync (RevenueCat)</h3>
+      <p>
+        WaterSpan Pro Lifetime purchases and automatic cross-device purchase restorations are processed by Apple App Store or Google Play Store and verified via <strong>RevenueCat</strong>. On app launch and foreground resume (for both Free and Pro users), RevenueCat initializes with an anonymous App User ID, store purchase/entitlement status, and basic app/device metadata strictly for <strong>app functionality, cross-device entitlement restoration, anonymous purchase/entitlement analytics, and fraud prevention</strong> (never for advertising or cross-app tracking). WaterSpan never receives your credit card or billing details, and never attaches or transmits your plant list or care logs to RevenueCat or any external server.
+      </p>
+
+      <h3>5. Data Retention &amp; How to Delete Your Data</h3>
+      <p>
+        All plant and care records remain exclusively on your device. You can delete your data at any time:
+      </p>
+      <ul>
+        <li><strong>On-device records &amp; local snapshots:</strong> Delete individual plants or care logs in the app, tap <strong>Logs &amp; Settings &rarr; Settings &rarr; Delete All Data</strong> to permanently erase all local plants, care logs, restore snapshots, backup keys, scheduled reminders, and cached export files, or uninstall WaterSpan.</li>
+        <li><strong>Anonymous purchase/entitlement records:</strong> To request deletion of anonymous RevenueCat purchase/entitlement metadata associated with your installation, email <a href="mailto:dosespan@icloud.com">dosespan@icloud.com</a> with your store order receipt ID (Apple and Google retain statutory billing records under their own store policies).</li>
+      </ul>
+
+      <h3>6. Children's Privacy</h3>
+      <p>
+        WaterSpan is a general-audience home and gardening utility and is not specifically directed to children under 13 (or the applicable minimum age in your jurisdiction). We do not knowingly collect personal information from children.
+      </p>
+
+      <h3>7. Contact Us</h3>
+      <p>
+        If you have questions regarding this Privacy Policy or WaterSpan privacy practices, please contact:<br />
+        Email: <a href="mailto:dosespan@icloud.com">dosespan@icloud.com</a>
+      </p>
+    </section>
+
+    <section id="korean" class="card" lang="ko">
+      <h2>한국어 — 개인정보처리방침</h2>
+
+      <h3>1. 개요</h3>
+      <p>
+        <strong>WaterSpan</strong>(번들/패키지 ID: <code>com.francisco.waterspan</code>)은 회원가입 및 외부 서버 전송 없이 기기 내부에서만 동작하는 오프라인 실내 식물 물주기·케어 기록 앱입니다. 개발자는 사용자의 식물·관리 기록을 수집·저장·열람하는 별도 서버나 광고·행태분석 추적을 운영하지 않습니다.
+      </p>
+
+      <h3>2. 기기 내 저장 항목 및 처리 방식</h3>
+      <ul>
+        <li><strong>기기 내 로컬 저장 기록:</strong> 사용자가 입력한 식물 이름·품종·공간 태그, 물주기/비료/분갈이 주기, 흙 촉촉함 미루기(+2일), 겨울 휴면기 설정, 케어 기록(최신 최대 8,000건 로컬 보관)은 오직 사용자 기기 내부 저장소에만 보관됩니다.</li>
+        <li><strong>홈 화면 위젯:</strong> WaterSpan Pro 위젯을 추가한 경우 오늘 물 줄 식물 수, 지연 여부, 다음 예정일, 갱신 시각 요약 정보만 기기 내부 위젯 저장소에 읽기 전용으로 기록됩니다.</li>
+        <li><strong>Android 자동 백업 비활성화:</strong> 기기 내 로컬 데이터베이스가 의도치 않게 외부 클라우드에 자동 업로드되지 않도록 Android 자동 백업을 비활성화(<code>android:allowBackup="false"</code>)했습니다.</li>
+        <li><strong>수동 백업 및 내보내기:</strong> 사용자가 직접 <em>JSON 백업</em> 또는 <em>CSV 내보내기</em>를 누른 경우에만 기기 내 앱 캐시에 임시 파일을 생성해 운영체제 공유 시트를 호출합니다. 이메일·클라우드 등 수신 앱이 첨부 파일을 안정적으로 읽을 수 있도록 임시 내보내기 파일은 앱 캐시에 최대 24시간 보관된 뒤 다음 앱 실행 시 자동 삭제됩니다(<em>모든 데이터 삭제</em> 실행 시 즉시 삭제).</li>
+      </ul>
+
+      <h3>3. 앱 접근 권한 안내</h3>
+      <ul>
+        <li><strong>로컬 알림 권한(<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>):</strong> 사용자가 설정한 시각에 하루 묶음 물주기 로컬 알림을 전달하기 위해서만 사용됩니다. Android 정확한 알람 권한(<code>SCHEDULE_EXACT_ALARM</code>)은 명시적으로 차단되어 사용하지 않습니다.</li>
+        <li><strong>인앱 결제 권한(<code>com.android.vending.BILLING</code>):</strong> 공식 스토어를 통한 선택적 WaterSpan Pro 평생 소장 결제 및 구매 복원에만 사용됩니다.</li>
+        <li>WaterSpan은 카메라, 사진·미디어 라이브러리, 마이크, 연락처, 위치정보 및 건강·금융 데이터에 <strong>접근하지 않습니다</strong>.</li>
+      </ul>
+
+      <h3>4. 인앱 결제 및 익명 권한 동기화 (RevenueCat)</h3>
+      <p>
+        WaterSpan Pro 평생 소장 결제 및 기기 간 자동 구매 복원은 Apple App Store 및 Google Play 스토어 결제 시스템과 <strong>RevenueCat</strong>을 통해 처리됩니다. 무료·유료 사용자 모두 앱 실행 및 포그라운드 복귀 시 다른 기기 구매 자동 복원·권한 확인·익명 결제 분석·부정 사용 방지 목적으로 RevenueCat SDK가 초기화되어 익명 앱 사용자 ID, 구매 권한 상태 및 기본 앱/기기 메타데이터를 암호화 검증합니다(광고·타사 앱 추적에 절대 사용하지 않음). 개발자는 카드번호 등 결제 수단에 접근하지 않으며, 식물 목록이나 케어 기록은 RevenueCat이나 어떠한 외부 서버로도 절대 전송되지 않습니다.
+      </p>
+
+      <h3>5. 데이터 보관 기간 및 파기(삭제) 방법</h3>
+      <p>
+        모든 식물·케어 기록은 사용자 기기 내부에만 저장됩니다. 사용자는 언제든 직접 데이터를 삭제할 수 있습니다.
+      </p>
+      <ul>
+        <li><strong>기기 내 식물·케어 기록 및 스냅샷:</strong> 앱 내에서 개별 식물이나 케어 기록을 삭제하거나, <strong>기록 · 설정 &rarr; 설정 &rarr; 모든 데이터 삭제</strong>를 눌러 모든 로컬 식물, 케어 기록, 복원 스냅샷, 백업 키, 예약 알림, 임시 내보내기 캐시 파일을 즉시 영구 파기할 수 있습니다(앱 삭제 시에도 영구 파기).</li>
+        <li><strong>익명 인앱 결제 영수증 기록:</strong> RevenueCat에 보관된 익명 구매·권한 검증 기록의 삭제를 원하실 경우 스토어 주문번호와 함께 <a href="mailto:dosespan@icloud.com">dosespan@icloud.com</a>으로 요청해 주시면 처리해 드립니다(Apple/Google 스토어 자체의 법정 결제 영수증은 각 스토어 정책을 따릅니다).</li>
+      </ul>
+
+      <h3>6. 아동의 개인정보 보호</h3>
+      <p>
+        WaterSpan은 일반 가정용 실내 식물 관리 유틸리티이며 만 14세 미만 아동을 대상으로 제작되지 않았습니다. 개발자는 아동의 개인정보를 고의로 수집하지 않습니다.
+      </p>
+
+      <h3>7. 개인정보 보호 문의처</h3>
+      <p>
+        개인정보처리방침 관련 문의 사항은 아래 이메일로 연락해 주시기 바랍니다.<br />
+        이메일: <a href="mailto:dosespan@icloud.com">dosespan@icloud.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 WaterSpan &nbsp;|&nbsp; <a href="./index.html">Support / 고객지원</a>
+    </footer>
+  </div>
+</body>
+</html>
